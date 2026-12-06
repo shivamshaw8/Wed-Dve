@@ -1,0 +1,18 @@
+body{
+    background-color: #f59d9d;
+}
+#box{
+    color: #c33b3b;
+}
+.class{
+    
+    color: #cee78d;
+    font-size: 20px;
+}
+button{
+    background-color:green;
+    border:none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
