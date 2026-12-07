@@ -70,6 +70,42 @@
 // // marks[1]=90;
 // console.log(marks)
 
+// let a="100";
+// let b=50;
+// console.log(a+b);
+// console.log(a-b);
+// console.log(a*b);
+// console.log(a/b);
+// console.log(Number(a)+b);
+// console.log(Number(a)-b);
+// console.log(Number(a)*b);
+// console.log(Number(a)/b);
 
+// let age = 21;
+// let hasID = true;
+// let isMember = false;
 
+// if (age >= 18 && hasID) {
+//   console.log("You are eligible to enter.");
+// }
 
+// if (isMember || hasID) {
+//   console.log("You are eligible for a discount.");
+// }
+
+// if(age<18){
+//   console.log("You are not a member.");
+// }
+
+// let username = "admin";
+// let password = "12345";
+// let enteredUsername = "admin";
+// let enteredPassword = "12345";
+// let attempts = 3;
+
+// if (enteredUsername === username && enteredPassword === password) {
+//   console.log("Login successful.");
+// } else {
+//   attempts--;
+//   console.log(`Invalid credentials. You have ${attempts} attempts left.`);
+// }
