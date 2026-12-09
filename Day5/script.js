@@ -89,11 +89,24 @@
 //     console.log(i);
 // }
 
-for(i=1;i<=10;i++){
-    if (i==5)continue;
-    if (i==9) break;
-    console.log(i);
-    
-}
+// for(i=1;i<=10;i++){
+//     if (i==5)continue;
+//     if (i==9) break;
+//     console.log(i);
 
+// }
 
+// function greet(){
+//     console.log("hello");
+// }
+// greet();
+
+// function greet(name){
+//     console.log(`hello ${name}`);
+// }
+// greet("Shivam");
+
+// function sum(a,b){
+//     return a+b;
+// }
+// console.log(sum(2,3));
